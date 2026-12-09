@@ -1,58 +1,77 @@
 <div align="center">
 
-# 🚀 **Rickverse Explorer**
+# Rickverse Explorer
 
-Front-end application developed to explore the *Rick and Morty* universe, consuming data from [The Rick and Morty API](https://rickandmortyapi.com/).
+**Front-end em React para explorar personagens, episódios e localizações do universo Rick and Morty.**
 
-[![Status](https://img.shields.io/badge/status-active-brightgreen?style=for-the-badge)]()
-[![GitHub](https://img.shields.io/badge/GitHub-Ailton_Sena-000?style=for-the-badge&logo=github)](https://github.com/Sena32)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ailton_Sena-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ailtonsenap/)
+![Linguagem](https://img.shields.io/github/languages/top/Sena32/rickverse-explorer-app)
+![Licença](https://img.shields.io/github/license/Sena32/rickverse-explorer-app)
+![Status](https://img.shields.io/badge/status-estudo-yellow)
+
+[Documentação](docs/) · [Reportar problema](https://github.com/Sena32/rickverse-explorer-app/issues)
 
 </div>
 
----
+## Sobre
 
-### 🧠 **Sobre o projeto**
+Aplicação criada para estudar o consumo de APIs públicas, a componentização em React e o empacotamento com Docker. Os dados vêm da [The Rick and Morty API](https://rickandmortyapi.com/).
 
-Aplicação criada para estudo de consumo de APIs públicas, componentização em React e uso de Docker para empacotamento.  
-Permite visualizar personagens, localizações e episódios do universo de *Rick and Morty* de forma dinâmica e interativa.
+## Funcionalidades
 
----
+- Listagem paginada de personagens, episódios e localizações
+- Página de detalhe de cada personagem, episódio e localização
+- Estados de carregamento e de erro
+- Empacotamento com Docker
 
-### ⚙️ **Funcionalidades**
+## Stack
 
-- [x] Listagem de personagens, episódios e localizações  
-- [x] Busca por nome de personagem  
-- [x] Visualização de detalhes individuais  
-- [x] Containerização com Docker  
-- [ ] Filtro avançado por espécie e status (em desenvolvimento)
+React 18 · Create React App · React Router 6 · React Bootstrap · Axios · Docker
 
----
+## Como rodar
 
-### 🧱 **Stack utilizada**
-
-| Tipo | Tecnologias |
-|------|--------------|
-| **Linguagem** | JavaScript |
-| **Framework** | React |
-| **Estilo** | HTML / CSS / Bootstrap |
-| **Outros** | Docker / Makefile |
-
----
-
-### 🧪 **Como executar localmente**
+Pré-requisito: Node.js e npm (ou Docker).
 
 ```bash
-# Clone este repositório
-git clone https://github.com/Sena32/rickverse-explorer-app.git
-
-# Acesse a pasta do projeto
-cd rickverse-explorer-app
+npm install
+npm start
 ```
-<br />
-<div align="center">
-  <small>Developed by Ailton de Sena Pinheiro - 09/2023</small>
 
-  [![GitHub Badge](https://img.shields.io/badge/Ailton_Sena-000?style=for-the-badge&logo=github&logoColor=white&link=https://www.linkedin.com/in/ailtonsenap)](https://github.com/Sena32/)
-    [![Linkedin Badge](https://img.shields.io/badge/Ailton_Sena-000?style=for-the-badge&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/ailtonsenap)](https://www.linkedin.com/in/ailtonsenap/) 
+Abra http://localhost:3000. Com Docker, use `make image-build` e `make container-start`.
+
+## Testes
+
+Ainda não há testes automatizados: o único teste é o do scaffold do Create React App. Próximo passo: testes das listas, do detalhe e dos helpers com mock do Axios.
+
+## Documentação
+
+- [Arquitetura](docs/ARCHITECTURE.md): rotas, componentes, fluxo de dados e pontos de atenção
+
+## O que estudei aqui
+
+- Consumo de API REST pública com Axios
+- Componentização e componentes compartilhados em React
+- Rotas aninhadas com React Router 6
+- Empacotamento da aplicação com Docker e Makefile
+
+## Roadmap
+
+- [x] Listagem e detalhe de personagens, episódios e localizações
+- [x] Containerização com Docker
+- [ ] Busca por nome e filtro por espécie e status
+- [ ] Testes reais com mock do Axios e CI no GitHub Actions
+- [ ] Hook único de busca de dados com tratamento de erro de rede
+- [ ] Dockerfile multi-stage servindo o build estático e deploy na Vercel ou Netlify
+
+## Licença
+
+GPL-3.0: veja [LICENSE](LICENSE).
+
+---
+<div align="center">
+
+Feito por <a href="https://github.com/Sena32">Ailton Sena</a>
+
+[![GitHub Badge](https://img.shields.io/badge/Ailton_Sena-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sena32/)
+[![Linkedin Badge](https://img.shields.io/badge/Ailton_Sena-000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ailtonsenap/)
+
 </div>
